@@ -1,51 +1,58 @@
-# Systems Engineering Programme
+Systems Engineering Programme
 
-**Status: Approved Baseline v1.0**
+Status: Gate 2 Review — Proposed Revision
+Programme target: 24 months
+Expected completion window: 18–30 months
 
-**Understand the machine. Engineer the systems. Optimize the computation.**
+Understand the machine. Engineer the systems. Optimize the computation.
 
-## 1. Overview
+1. Overview
 
 The Systems Engineering Programme is a structured engineering development framework focused on understanding, building, debugging, and optimizing software across the computing stack.
 
 It combines two complementary engineering disciplines:
 
-- **Systems Engineering:** Operating systems, Linux internals, networking, storage, distributed systems, concurrency, and infrastructure.
-- **High-Performance Computing (HPC):** Computer architecture, parallel computing, CPU optimization, GPU programming, and AI infrastructure.
+- Systems Engineering: Operating systems, Linux internals, networking, storage, distributed systems, concurrency, and infrastructure.
+- High-Performance Computing (HPC): Computer architecture, parallel computing, CPU optimization, GPU programming, numerical computing, and AI infrastructure.
 
-The programme establishes a shared technical foundation before introducing specialized engineering work.
+Systems Engineering is the primary discipline. HPC and AI infrastructure provide secondary specialization paths built on a shared technical foundation.
+
+The programme establishes fundamental engineering competence before introducing advanced and specialized work.
 
 It is designed to complement existing engineering projects rather than operate as an independent learning programme.
 
-## 2. Objective
+2. Objective
 
-Develop the practical engineering competence required to transition toward systems engineering and establish a credible entry point into performance engineering and HPC.
+Develop the practical engineering competence required to transition toward systems engineering and establish a credible foundation for further specialization in performance engineering, HPC, and AI infrastructure.
 
 The programme prioritizes:
 
 - Understanding how software interacts with hardware.
 - Building reliable, efficient, and maintainable systems.
 - Investigating performance bottlenecks.
-- Understanding operating systems and computer architecture.
-- Understanding compiler fundamentals and generated code.
-- Applying concurrency and parallel computing.
-- Developing practical experience with CPU and GPU execution.
+- Understanding computer architecture and operating systems.
+- Implementing memory management, concurrency, and compiler fundamentals.
+- Developing practical Linux and infrastructure engineering skills.
+- Applying parallel computing and numerical methods.
+- Understanding CPU and GPU execution.
+- Developing practical experience with CUDA and Triton.
 - Producing independently verifiable engineering evidence.
 
-## 3. Expected Outcome
+3. Expected Outcome
 
-The programme targets a strong generalist foundation with two specialization entry points:
+The programme targets a strong generalist engineering foundation with three complementary competency areas:
 
-1. Systems engineering.
-2. High-performance computing and AI infrastructure.
+1. Systems Engineering: Systems programming, operating systems, infrastructure, networking, storage, concurrency, and distributed systems.
+2. Performance Engineering: Profiling, benchmarking, optimization, memory behavior, and computational efficiency.
+3. HPC and AI Infrastructure: Parallel computing, GPU programming, numerical workloads, and AI inference infrastructure.
 
-It does not claim to produce a professional Linux kernel specialist, GPU performance engineer, or distributed systems specialist within a fixed period.
+The programme does not claim to produce a professional Linux kernel specialist, GPU performance engineer, or distributed systems specialist within a fixed period.
 
 Specialist competence requires further experience, sustained practice, and substantial work in the relevant engineering domain.
 
 The programme establishes foundational competence and credible engineering evidence from which deeper specialization can develop.
 
-## 4. Starting Level
+4. Starting Level
 
 The starting assumption is a working software engineer with practical engineering experience and gaps in low-level systems knowledge.
 
@@ -54,23 +61,33 @@ The programme does not assume mastery of:
 - C and manual memory management.
 - Computer architecture and assembly.
 - Operating system internals.
+- Compiler construction.
 - Low-level concurrency.
 - CPU and GPU performance engineering.
 - Distributed systems implementation.
+- Numerical computing and parallel programming.
 
-Foundational knowledge will be assessed rather than assumed. The assessment instrument and entry procedure are defined through Gate 2.
+Foundational knowledge must be assessed rather than assumed.
 
-## 5. Programme Architecture
+The baseline assessment instrument and entry procedure are defined in "docs/curriculum.md".
 
-**Systems → Performance → Compute.**
+Existing competence may be recognized when supported by sufficient implementation, testing, documentation, and independent assessment evidence.
 
-A shared technical foundation, including compiler fundamentals, is followed by alternating learning blocks: systems engineering (primary), then HPC (secondary).
+5. Programme Architecture
+
+Systems → Performance → Compute.
+
+The programme follows a progressive nine-block structure.
+
+A shared technical foundation establishes computer architecture, systems programming, compiler fundamentals, and programming language competence.
+
+Systems Engineering remains the primary learning path. HPC and AI infrastructure introduce advanced computational concepts and GPU engineering on top of that foundation.
 
 The programme uses existing engineering projects as its primary practical learning environment. Independent exercises address competencies that existing projects do not adequately cover.
 
-Technical dependencies, sequencing, deliverables, and progression criteria are defined in `architecture.md`.
+Technical dependencies, sequencing, deliverables, workload estimates, and progression criteria are defined in ""docs/architecture.md"" (docs/architecture.md) and ""docs/curriculum.md"" (docs/curriculum.md).
 
-## 6. Learning Strategy
+6. Learning Strategy
 
 Existing engineering projects are the primary source of practical learning.
 
@@ -80,25 +97,27 @@ The programme will not duplicate work already being performed in existing reposi
 
 Examples include:
 
-- Existing operating system work provides practical systems programming and operating system experience.
+- Existing operating system work provides opportunities to study systems programming, operating system behavior, and infrastructure.
 - A possible future microkernel project may provide deeper operating system architecture experience.
 - Existing infrastructure work provides opportunities to study Linux, automation, isolation, and reliability.
+- Existing compiler and environment integration work provides opportunities to study parsing, integration, and execution concepts where technically applicable.
 - Independent networking exercises address networking concepts not adequately covered by existing projects.
-- Performance investigations use existing code before introducing unrelated benchmarking projects.
+- Performance investigations use existing implementations before introducing unrelated benchmarking projects.
+- GPU experiments build on existing numerical and computational work where suitable.
 
-The project-to-competency map, maintained as part of the programme architecture, identifies where existing repositories provide sufficient evidence and where independent exercises are necessary.
+The project-to-competency map identifies where existing repositories may provide sufficient evidence and where independent exercises are necessary.
 
-Repository suitability must be established through implementation, testing, and documentation evidence rather than assumed from project descriptions.
+Repository suitability must be established through source inspection, implementation, testing, and documentation evidence rather than assumed from project descriptions.
 
-## 7. Completion Criteria
+7. Completion Criteria
 
-Every learning stage requires three elements:
+Every learning block requires three elements:
 
-- **Exposure:** Demonstrate understanding of the relevant concepts.
-- **Deliverable:** Produce a practical implementation or technical investigation.
-- **Assessment:** Satisfy a predefined, objective pass test.
+- Exposure: Demonstrate understanding of the relevant concepts.
+- Deliverable: Produce a practical implementation or technical investigation.
+- Assessment: Satisfy predefined, objective acceptance criteria.
 
-The pass test must be documented before the stage begins. See `architecture.md`, section 11.
+Acceptance criteria must be documented before implementation or assessment begins.
 
 A deliverable must include appropriate evidence, such as:
 
@@ -108,61 +127,87 @@ A deliverable must include appropriate evidence, such as:
 - Benchmark results, where applicable.
 - Profiling or debugging evidence.
 - Documented design decisions.
+- Technical reports.
 - Known limitations.
 
-At least one external check is required per stage. Acceptable checks include peer review, external code review, a reviewed open-source contribution, or adversarial technical review.
+Independent external assessment is required for every block.
 
 Self-assessment alone is insufficient.
 
-## 8. Engineering Languages
+The assessment framework, evidence requirements, and progression policy are defined in ""docs/curriculum.md"" (docs/curriculum.md).
+
+8. Engineering Languages
 
 Languages are selected according to their engineering purpose.
 
-| Language | Purpose |
-|---|---|
-| C | Memory management and low-level systems programming |
-| C++ | Performance-critical software and CUDA development |
-| Rust | Memory-safe systems programming |
-| Assembly | Understanding machine instructions and compiler output |
-| Python | Automation, numerical experiments, and Triton development |
-| CUDA | NVIDIA GPU programming |
-| Triton | GPU kernel development |
+Language| Engineering role
+C| Memory management, low-level programming, and systems interfaces
+C++| Resource management, abstractions, and performance-oriented programming
+Rust| Memory-safe systems programming and reliable systems components
+Python| Automation, testing, numerical computing, benchmarking, and AI infrastructure
+Assembly| Understanding machine instructions and compiler output
+CUDA| NVIDIA GPU programming and optimization
+Triton| GPU kernel development and experimentation
 
-C comes first, and C++ precedes CUDA.
+C comes first because it establishes the foundations of memory management and low-level execution.
 
-Rust may start any time after the C and memory fundamentals, when project work calls for it. It does not have to wait for C++.
+C++ builds on those foundations and introduces resource management, abstractions, and performance-oriented programming.
 
-Assembly is learned through practical inspection of compiler-generated output rather than as a separate language specialization.
+Rust follows the established C and memory fundamentals. It may be introduced when project work calls for it and does not have to wait for C++ mastery.
 
-## 9. Hardware and Development Environment
+Python is included as an assessed engineering language in the proposed Gate 2 curriculum. Its practical applications include automation, testing, numerical experiments, benchmarking, and AI infrastructure workflows.
 
-The programme uses a CPU-first development strategy.
+C++ precedes CUDA. Assembly is learned through practical inspection of compiler-generated output rather than as a separate language specialization.
 
-GPU development follows a cloud-access model when compatible local hardware is unavailable.
+9. Hardware and Development Environment
+
+The programme follows a local-first, CPU-capable development strategy with supplementary GPU resources.
+
+The approved hardware procurement requirements are maintained in ""hardware.md"" (hardware.md).
+
+The hardware baseline prioritizes:
+
+- NVIDIA RTX 4060 Laptop GPU with 8 GB VRAM.
+- Upgradeable system memory, preferably 32 GB DDR5.
+- A capable modern H-series or HS/HX processor.
+- NVMe storage.
+- Effective sustained cooling.
+- Linux compatibility.
+
+GPU development uses compatible local hardware as the primary environment where available.
+
+Cloud GPU resources supplement local development when workloads exceed available hardware capabilities or require additional compute resources.
 
 GPU experiments must document:
 
-- GPU model.
+- GPU and CPU models.
 - Available memory.
-- Software and driver versions.
-- CUDA and compiler versions.
+- Operating system.
+- Driver and CUDA versions.
+- Compiler and framework versions.
 - Benchmark configuration.
 - Workload characteristics.
+- Measurement methodology.
 
 Cloud resources must be used selectively, with cost and reproducibility considered.
 
-Provider selection, budget ceiling, and the standard GPU environment record are confirmed at Gate 2.
+No paid cloud GPU resource may be provisioned or used without explicit budget authorization.
 
-## 10. Portfolio Requirements
+CPU implementations remain available for essential algorithmic learning objectives when compatible GPU hardware is unavailable.
+
+10. Portfolio and Open-Source Requirements
 
 Engineering competence must be independently inspectable.
 
-The programme requires a public portfolio built around:
+The programme requires a public technical portfolio built around:
 
 - GitHub repositories.
+- Practical implementations.
 - Technical documentation.
-- Architecture decisions.
-- Testing and benchmark results.
+- Architecture and design decisions.
+- Automated testing.
+- Reproducible experiments.
+- Benchmark and profiling results.
 - Performance investigations.
 - Meaningful open-source contributions.
 
@@ -170,35 +215,78 @@ Technical writing should explain engineering decisions, implementation trade-off
 
 Project completion without supporting evidence does not satisfy the portfolio requirement.
 
-A performance claim without a reproducible measurement and documented environment is not portfolio evidence.
+A performance claim without a reproducible measurement and documented environment is not sufficient evidence.
 
-The minimum open-source contribution threshold is confirmed at Gate 2. The provisional target is at least one reviewed patch in a systems-adjacent project, with the review publicly inspectable.
+The proposed minimum open-source contribution requirement is at least one substantive, accepted upstream contribution to a systems-related project. Its formal acceptance criteria are defined in "docs/curriculum.md".
 
-## 11. Time Expectations
+11. Programme Duration and Workload
 
-An initial planning horizon of approximately 18 months may provide 800–1,170 focused hours at 10–15 hours per week.
+The programme adopts the following duration policy:
 
-The weekly 10–15 hours include work on existing projects when that work produces programme evidence. The programme adds no separate hour budget.
+- Target duration: 24 months.
+- Expected completion window: 18–30 months.
+- Extension: Permitted beyond 30 months when necessary to meet competency and assessment requirements.
 
-This is a scheduling estimate, not a mastery guarantee.
+The 24-month target is a planning objective, not a guaranteed completion deadline.
 
-The actual duration depends on existing competence, project complexity, available hardware, and assessment results.
+The revised curriculum estimates a core workload of 835–1,120 hours.
 
-The programme advances through demonstrated outcomes rather than calendar deadlines. The workload estimate must be validated against the actual deliverables during Gate 2.
+A 15% contingency allowance has been proposed to account for debugging, integration, remediation, assessment preparation, and unexpected technical complexity.
 
-## 12. Governance
+If approved, the resulting planning estimate will be approximately 960–1,290 hours, including contingency.
+
+The expected weekly commitment is 10–15 hours.
+
+Weekly commitment| Estimated completion
+10 hours| 22–30 months
+12.5 hours| 18–24 months
+15 hours| 15–20 months
+
+The weekly commitment includes qualifying work on existing engineering projects when that work produces programme evidence. The programme does not add a separate hour budget for unrelated project activities.
+
+These figures are planning estimates, not mastery guarantees.
+
+Actual completion time depends on existing competence, project complexity, available hardware, assessment outcomes, and remediation requirements.
+
+The programme advances through demonstrated outcomes rather than calendar deadlines. Technical requirements must not be reduced simply to meet the target duration.
+
+The detailed workload breakdown and contingency decision are maintained in "docs/curriculum.md".
+
+12. Governance
 
 The programme follows three explicit review gates.
 
-- **Gate 1: Architecture approval** — Approve programme scope, starting level, career outcome, learning architecture, track sequencing, and completion model.
-- **Gate 2: Curriculum approval** — Approve curriculum, technical dependencies, learning resources, workload assumptions, assessment instruments, and progression criteria.
-- **Gate 3: Engineering execution approval** — Approve practical projects, engineering standards, testing requirements, and decision records.
+- Gate 1: Architecture approval — Approve programme scope, starting level, career outcome, learning architecture, track sequencing, and completion model.
+- Gate 2: Curriculum approval — Approve curriculum blocks, technical dependencies, workload assumptions, learning resources, assessment instruments, and progression criteria.
+- Gate 3: Engineering execution approval — Approve practical projects, engineering standards, testing requirements, and execution readiness.
 
-The roadmap must be reviewed at the end of every learning stage.
+The roadmap must be reviewed at the end of every learning block.
 
-Changes to programme scope, sequencing, language strategy, or specialization priorities must be documented through Architecture Decision Records (ADRs).
+Changes to programme scope, sequencing, language strategy, specialization priorities, or acceptance requirements must be documented and reflected in the relevant programme documentation.
 
-## 13. Guiding Principle
+Programme-level curriculum decisions and their approval status are maintained in "docs/curriculum.md". No separate ADR-001 document is required.
+
+The README, architecture, curriculum, and hardware requirements must remain consistent.
+
+13. Programme Documentation
+
+The repository maintains four primary documentation files:
+
+Document| Responsibility
+"README.md"| Programme overview, objectives, duration, and navigation
+"docs/architecture.md"| Programme architecture, principles, dependencies, and structural design
+"docs/curriculum.md"| Curriculum blocks, workload, assessments, progression, and programme decisions
+"hardware.md"| Hardware procurement requirements and specifications
+
+The curriculum is the single source of truth for programme execution and curriculum-level decisions.
+
+The architecture defines how the programme is structured.
+
+The hardware document defines the procurement baseline and hardware requirements.
+
+The README provides the entry point and high-level programme description.
+
+14. Guiding Principle
 
 Understand the machine.
 
